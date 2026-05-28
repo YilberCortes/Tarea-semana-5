@@ -1,0 +1,9 @@
+Las APIs permiten que diferentes aplicaciones se comuniquen
+entre sí de manera organizada y automática.
+En una comunidad pueden ayudar a compartir información en
+tiempo real entre ciudadanos y entidades locales.
+También facilitan el envío de reportes como daños, problemas o
+alertas de seguridad de forma estructurada, esto permite que la
+información llegue más rápido a quienes pueden resolver los
+problemas. Además, ayudan a centralizar los datos en un solo
+sistema accesible para todos los usuarios

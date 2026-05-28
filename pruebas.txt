@@ -1,0 +1,5 @@
+Descripcion del ejercicio de server
+Segun la ruta escrita en el navegador podemos ir a diferentes
+partes de la pagina web, esos serian los caminos o mini paginas,
+asi como en paginas grandes cuando te redirigen a otros lugares
+dando click en un boton

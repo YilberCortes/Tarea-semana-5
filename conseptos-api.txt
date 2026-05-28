@@ -1,0 +1,6 @@
+Esta ruta recibe información enviada por el usuario mediante
+la entrada POST. El servidor toma el mensaje enviado y responde
+con un objeto JSON indicando que el reporte fue recibido
+correctamente.
+En una aplicación comunitaria podría servir para enviar reportes,
+quejas, solicitudes o mensajes de las personas
